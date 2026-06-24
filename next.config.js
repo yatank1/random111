@@ -3,10 +3,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  // Allow images from local files
-  webpack: (config) => {
-    return config;
-  },
+  output: "standalone",
 };
 
 module.exports = nextConfig;
